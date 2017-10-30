@@ -1,0 +1,1 @@
+Welcome to the Small_Project_Machine_Learning_for_selfstudy wiki!
